@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-11-28T21:30:53Z",
+    "last_updated": "2026-11-29T21:32:57Z",
     "portfolio_bias": "BEAR MARKET",
     "portfolio_score": 29,
     "interpretation": "Bear market conditions \u2014 no longs, bear rallies only"
@@ -117,36 +117,36 @@
     {
       "ticker": "BTC",
       "yf_ticker": "BTC-USD",
-      "close": 59192.26,
-      "as_of": "Nov 28, 2026",
+      "close": 59342.86,
+      "as_of": "Nov 29, 2026",
       "composite_score": 8,
       "bias": "BEAR MARKET",
       "alignment": 1,
       "vix": null,
       "sma": {
         "sma10": {
-          "value": 60284.71,
+          "value": 60041.73,
           "above": false,
-          "distance_pct": -1.81,
-          "days_count": 24
+          "distance_pct": -1.16,
+          "days_count": 25
         },
         "sma20": {
-          "value": 64375.86,
+          "value": 63588.31,
           "above": false,
-          "distance_pct": -8.05,
-          "days_count": 24
+          "distance_pct": -6.68,
+          "days_count": 25
         },
         "sma50": {
-          "value": 73775.27,
+          "value": 73306.46,
           "above": false,
-          "distance_pct": -19.77,
-          "days_count": 38
+          "distance_pct": -19.05,
+          "days_count": 39
         },
         "sma200": {
-          "value": 71704.5,
+          "value": 71605.48,
           "above": false,
-          "distance_pct": -17.45,
-          "days_count": 17
+          "distance_pct": -17.13,
+          "days_count": 18
         }
       }
     }
