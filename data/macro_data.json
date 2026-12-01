@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-01T03:32:31Z",
+    "last_updated": "2026-12-01T04:21:29Z",
     "next_update": "2026-12-02T13:00:00Z"
   },
   "inflation_labor": {
@@ -80,13 +80,13 @@
       "delta_dir": "down"
     },
     "dxy": {
-      "value": 104.344,
-      "delta_pct": 0.23,
+      "value": 104.353,
+      "delta_pct": 0.24,
       "delta_dir": "up"
     },
     "wti": {
-      "value": 83.34,
-      "delta_pct": 0.9,
+      "value": 83.7,
+      "delta_pct": 0.48,
       "delta_dir": "down"
     },
     "vix": {
@@ -117,7 +117,7 @@
       "score": 3,
       "items": [
         "10Y 4.94% > 4.0%",
-        "WTI $83.34 > $80",
+        "WTI $83.70 > $80",
         "VIX 21.96 > 20"
       ]
     },
@@ -129,7 +129,7 @@
         "CPI 4.1% (hot)",
         "Core CPI 2.9% (hot)",
         "PCE 3.8% (hot)",
-        "DXY 104.3 \u2265 103 (elevated)"
+        "DXY 104.4 \u2265 103 (elevated)"
       ]
     }
   },
@@ -147,10 +147,10 @@
     "anfci": -0.443,
     "hy_oas": 3.68,
     "ig_oas": 1.22,
-    "ecb_t": 6.455,
-    "boj_t": 3.921,
+    "ecb_t": 6.454,
+    "boj_t": 3.922,
     "pboc_t": 7.232,
-    "g4_total_t": 24.34
+    "g4_total_t": 24.341
   },
   "inflation_expectations": {
     "exp_1y": {
