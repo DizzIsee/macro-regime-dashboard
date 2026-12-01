@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-01T04:21:29Z",
+    "last_updated": "2026-12-01T09:41:25Z",
     "next_update": "2026-12-02T13:00:00Z"
   },
   "inflation_labor": {
@@ -75,23 +75,23 @@
       "delta_dir": "up"
     },
     "yield_10y": {
-      "value": 4.94,
-      "delta_bps": null,
+      "value": 4.92,
+      "delta_bps": -1,
       "delta_dir": "down"
     },
     "dxy": {
-      "value": 104.353,
-      "delta_pct": 0.24,
-      "delta_dir": "up"
+      "value": 104.195,
+      "delta_pct": 0.16,
+      "delta_dir": "down"
     },
     "wti": {
-      "value": 83.7,
-      "delta_pct": 0.48,
+      "value": 83.0,
+      "delta_pct": 0.73,
       "delta_dir": "down"
     },
     "vix": {
-      "value": 21.96,
-      "delta_pct": 7.77,
+      "value": 21.27,
+      "delta_pct": 3.01,
       "delta_dir": "down"
     },
     "fed_funds": {
