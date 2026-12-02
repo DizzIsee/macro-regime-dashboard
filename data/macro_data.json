@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-02T11:33:54Z",
+    "last_updated": "2026-12-02T12:07:25Z",
     "next_update": "2026-12-03T13:00:00Z"
   },
   "inflation_labor": {
@@ -80,18 +80,18 @@
       "delta_dir": "down"
     },
     "dxy": {
-      "value": 104.71,
-      "delta_pct": 0.04,
+      "value": 104.698,
+      "delta_pct": 0.03,
       "delta_dir": "up"
     },
     "wti": {
-      "value": 87.38,
-      "delta_pct": 0.81,
+      "value": 87.71,
+      "delta_pct": 1.19,
       "delta_dir": "up"
     },
     "vix": {
-      "value": 19.7,
-      "delta_pct": 2.34,
+      "value": 19.46,
+      "delta_pct": 1.09,
       "delta_dir": "up"
     },
     "fed_funds": {
@@ -117,7 +117,7 @@
       "score": 2,
       "items": [
         "10Y 4.93% > 4.0%",
-        "WTI $87.38 > $80"
+        "WTI $87.71 > $80"
       ]
     },
     "neutral": {
@@ -125,7 +125,7 @@
       "items": [
         "Unemployment 4.1% \u2264 Est 4.3% (in-line)",
         "NFP +165K beat Est +100K",
-        "VIX 19.70 \u2264 20",
+        "VIX 19.46 \u2264 20",
         "CPI 4.1% (hot)",
         "Core CPI 2.9% (hot)",
         "PCE 3.8% (hot)",
@@ -147,10 +147,10 @@
     "anfci": -0.443,
     "hy_oas": 3.6,
     "ig_oas": 1.21,
-    "ecb_t": 6.434,
-    "boj_t": 3.881,
+    "ecb_t": 6.433,
+    "boj_t": 3.88,
     "pboc_t": 7.232,
-    "g4_total_t": 24.279
+    "g4_total_t": 24.276
   },
   "inflation_expectations": {
     "exp_1y": {
