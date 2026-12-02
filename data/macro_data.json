@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_updated": "2026-12-01T09:41:25Z",
-    "next_update": "2026-12-02T13:00:00Z"
+    "last_updated": "2026-12-02T11:33:54Z",
+    "next_update": "2026-12-03T13:00:00Z"
   },
   "inflation_labor": {
     "cpi_yoy": {
@@ -70,29 +70,29 @@
   },
   "market_anchors": {
     "spx": {
-      "value": 7345,
-      "delta_pct": 0.65,
+      "value": 7404,
+      "delta_pct": 0.9,
       "delta_dir": "up"
     },
     "yield_10y": {
-      "value": 4.92,
-      "delta_bps": -1,
+      "value": 4.93,
+      "delta_bps": null,
       "delta_dir": "down"
     },
     "dxy": {
-      "value": 104.195,
-      "delta_pct": 0.16,
-      "delta_dir": "down"
+      "value": 104.71,
+      "delta_pct": 0.04,
+      "delta_dir": "up"
     },
     "wti": {
-      "value": 83.0,
-      "delta_pct": 0.73,
-      "delta_dir": "down"
+      "value": 87.38,
+      "delta_pct": 0.81,
+      "delta_dir": "up"
     },
     "vix": {
-      "value": 21.27,
-      "delta_pct": 3.01,
-      "delta_dir": "down"
+      "value": 19.7,
+      "delta_pct": 2.34,
+      "delta_dir": "up"
     },
     "fed_funds": {
       "value": "3.75\u20134.00%",
@@ -114,30 +114,30 @@
       "items": []
     },
     "tight": {
-      "score": 3,
+      "score": 2,
       "items": [
-        "10Y 4.94% > 4.0%",
-        "WTI $83.70 > $80",
-        "VIX 21.96 > 20"
+        "10Y 4.93% > 4.0%",
+        "WTI $87.38 > $80"
       ]
     },
     "neutral": {
-      "score": 9,
+      "score": 10,
       "items": [
         "Unemployment 4.1% \u2264 Est 4.3% (in-line)",
         "NFP +165K beat Est +100K",
+        "VIX 19.70 \u2264 20",
         "CPI 4.1% (hot)",
         "Core CPI 2.9% (hot)",
         "PCE 3.8% (hot)",
-        "DXY 104.4 \u2265 103 (elevated)"
+        "DXY 104.7 \u2265 103 (elevated)"
       ]
     }
   },
   "liquidity": {
     "us_score": 0.6981,
-    "global_score": 0.162,
-    "composite": 0.4301,
-    "composite_pctile": 43,
+    "global_score": 0.1479,
+    "composite": 0.423,
+    "composite_pctile": 42,
     "net_us_liq_t": 5.824,
     "walcl_t": 6.732,
     "tga_b": 902.0,
@@ -145,12 +145,12 @@
     "reserves_b": 2963.7,
     "nfci": -0.444,
     "anfci": -0.443,
-    "hy_oas": 3.68,
-    "ig_oas": 1.22,
-    "ecb_t": 6.454,
-    "boj_t": 3.922,
+    "hy_oas": 3.6,
+    "ig_oas": 1.21,
+    "ecb_t": 6.434,
+    "boj_t": 3.881,
     "pboc_t": 7.232,
-    "g4_total_t": 24.341
+    "g4_total_t": 24.279
   },
   "inflation_expectations": {
     "exp_1y": {
