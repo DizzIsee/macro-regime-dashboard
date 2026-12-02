@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-02T12:07:25Z",
+    "last_updated": "2026-12-02T16:33:30Z",
     "next_update": "2026-12-03T13:00:00Z"
   },
   "inflation_labor": {
@@ -70,29 +70,29 @@
   },
   "market_anchors": {
     "spx": {
-      "value": 7404,
-      "delta_pct": 0.9,
-      "delta_dir": "up"
-    },
-    "yield_10y": {
-      "value": 4.93,
-      "delta_bps": null,
+      "value": 7403,
+      "delta_pct": 0.04,
       "delta_dir": "down"
     },
+    "yield_10y": {
+      "value": 5.08,
+      "delta_bps": 3,
+      "delta_dir": "up"
+    },
     "dxy": {
-      "value": 104.698,
-      "delta_pct": 0.03,
+      "value": 104.832,
+      "delta_pct": 0.15,
       "delta_dir": "up"
     },
     "wti": {
-      "value": 87.71,
-      "delta_pct": 1.19,
+      "value": 86.98,
+      "delta_pct": 0.35,
       "delta_dir": "up"
     },
     "vix": {
-      "value": 19.46,
-      "delta_pct": 1.09,
-      "delta_dir": "up"
+      "value": 18.76,
+      "delta_pct": 2.55,
+      "delta_dir": "down"
     },
     "fed_funds": {
       "value": "3.75\u20134.00%",
